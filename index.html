@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>315 Toyon Ct — New Construction Luxury Home | Thousand Oaks</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="315 Toyon Ct — $2,049,000 | Brand New in Thousand Oaks">
+    <meta property="og:description" content="4 bed · 4.5 bath · 3,718 sqft. Brand-new Mediterranean luxury on a private cul-de-sac. Chef's kitchen, mountain views, 10-ft ceilings.">
+    <meta property="og:image" content="photos/exterior-front.jpg">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="315 Toyon Ct, Thousand Oaks — $2,049,000. Brand-new 2025 construction. 4 bed, 4.5 bath, 3,718 sqft Mediterranean luxury home on a private cul-de-sac. Mountain views, chef's kitchen, top-rated schools.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --accent: #1a2332;
+            --gold: #b8956a;
+            --gold-light: #d4b896;
+            --bg: #fafaf8;
+            --white: #ffffff;
+            --text: #2c2c2c;
+            --text-light: #6b7280;
+            --border: #e5e5e5;
+            --radius: 6px;
+            --max-width: 1200px;
+            --serif: 'Playfair Display', Georgia, serif;
+            --sans: 'Inter', -apple-system, system-ui, sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--sans);
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            background: rgba(255,255,255,0.97);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 2rem;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; color: var(--accent); letter-spacing: 0.5px; }
+        .logo span { color: var(--gold); }
+        .nav-right { display: flex; gap: 1.5rem; align-items: center; }
+        .nav-phone { color: var(--text-light); font-size: 0.9rem; text-decoration: none; }
+        .nav-phone:hover { color: var(--accent); }
+        .cta-btn {
+            background: var(--accent);
+            color: var(--white);
+            padding: 0.55rem 1.4rem;
+            border: none; border-radius: var(--radius);
+            font-size: 0.85rem; font-weight: 600; cursor: pointer;
+            text-decoration: none;
+            transition: all 0.2s;
+            letter-spacing: 0.3px;
+        }
+        .cta-btn:hover { background: #2a3a4e; }
+
+        /* HERO */
+        .hero {
+            margin-top: 56px;
+            height: 78vh; min-height: 520px;
+            background: linear-gradient(rgba(0,0,0,0.15), rgba(0,0,0,0.5)),
+                        url('photos/exterior-front.jpg') center/cover no-repeat;
+            display: flex; flex-direction: column; justify-content: flex-end;
+            padding: 3.5rem;
+            color: var(--white);
+        }
+        .hero .tag {
+            display: inline-block;
+            background: var(--gold);
+            padding: 0.35rem 1.1rem; border-radius: 3px;
+            font-size: 0.72rem; font-weight: 600;
+            text-transform: uppercase; letter-spacing: 1.5px;
+            margin-bottom: 1rem; width: fit-content;
+        }
+        .hero h1 {
+            font-family: var(--serif);
+            font-size: 3.2rem; font-weight: 700;
+            margin-bottom: 0.4rem;
+            text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+        }
+        .hero .sub {
+            font-size: 1.15rem; opacity: 0.9; font-weight: 300;
+            letter-spacing: 0.3px;
+        }
+
+        /* STATS BAR */
+        .stats-bar {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            padding: 1.8rem 2rem;
+            display: flex; justify-content: center; gap: 3.5rem;
+            flex-wrap: wrap;
+        }
+        .stat { text-align: center; }
+        .stat .number { font-family: var(--serif); font-size: 1.9rem; font-weight: 700; color: var(--accent); }
+        .stat .label { font-size: 0.72rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 1.5px; margin-top: 0.2rem; }
+        .stat.price .number { color: var(--gold); }
+
+        /* SECTIONS */
+        section { max-width: var(--max-width); margin: 0 auto; padding: 5rem 2rem; }
+        section h2 {
+            font-family: var(--serif);
+            font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem;
+        }
+        .section-sub {
+            color: var(--text-light); margin-bottom: 2.5rem; font-size: 1rem;
+        }
+
+        /* GALLERY */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+        }
+        .gallery-grid img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+        .gallery-grid img:hover { opacity: 0.92; }
+        .gallery-grid .hero-img {
+            grid-column: span 2; grid-row: span 2;
+            aspect-ratio: auto;
+        }
+        .gallery-grid .thumb { aspect-ratio: 4/3; }
+
+        /* LIGHTBOX */
+        .lightbox {
+            display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0,0,0,0.92); z-index: 200;
+            align-items: center; justify-content: center;
+            cursor: pointer;
+        }
+        .lightbox.active { display: flex; }
+        .lightbox img {
+            max-width: 90vw; max-height: 90vh;
+            object-fit: contain; border-radius: 4px;
+        }
+        .lightbox-close {
+            position: absolute; top: 1.5rem; right: 1.5rem;
+            color: white; font-size: 2rem; cursor: pointer;
+            background: none; border: none; font-family: var(--sans);
+        }
+        .lightbox-nav {
+            position: absolute; top: 50%; transform: translateY(-50%);
+            color: white; font-size: 2.5rem; cursor: pointer;
+            background: rgba(255,255,255,0.15); border: none;
+            width: 50px; height: 50px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .lightbox-nav.prev { left: 1.5rem; }
+        .lightbox-nav.next { right: 1.5rem; }
+
+        /* FEATURES */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        .feature { display: flex; gap: 1.1rem; align-items: flex-start; }
+        .feature .icon {
+            width: 50px; height: 50px; min-width: 50px;
+            background: var(--accent); color: var(--white);
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.3rem;
+        }
+        .feature h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.3rem; }
+        .feature p { color: var(--text-light); font-size: 0.9rem; line-height: 1.6; }
+
+        /* VIDEO */
+        .video-section { background: var(--white); }
+        .video-inner { max-width: var(--max-width); margin: 0 auto; padding: 5rem 2rem; }
+        .video-wrapper {
+            position: relative;
+            aspect-ratio: 16/9;
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: #000;
+        }
+        .video-wrapper video {
+            width: 100%; height: 100%; object-fit: cover;
+        }
+
+        /* NEIGHBORHOOD */
+        .neighborhood { background: var(--white); }
+        .neighborhood-inner { max-width: var(--max-width); margin: 0 auto; padding: 5rem 2rem; }
+        .neighborhood-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: start;
+        }
+        .map-container {
+            border-radius: var(--radius);
+            overflow: hidden;
+            min-height: 380px;
+        }
+        .map-container iframe { width: 100%; height: 380px; border: 0; }
+        .poi-list { list-style: none; }
+        .poi-list li {
+            padding: 0.85rem 0;
+            border-bottom: 1px solid var(--border);
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .poi-name { font-weight: 500; font-size: 0.95rem; }
+        .poi-dist { color: var(--text-light); font-size: 0.85rem; }
+
+        /* OPEN HOUSE BANNER */
+        .open-house-banner {
+            background: var(--gold);
+            color: var(--white);
+            text-align: center;
+            padding: 1rem 2rem;
+            font-weight: 600;
+            font-size: 1rem;
+            letter-spacing: 0.3px;
+        }
+        .open-house-banner span {
+            font-weight: 300; opacity: 0.9; margin-left: 0.5rem;
+        }
+
+        /* CONTACT */
+        .contact { background: var(--accent); color: var(--white); }
+        .contact-inner { max-width: 580px; margin: 0 auto; padding: 5rem 2rem; text-align: center; }
+        .contact h2 { color: var(--white); font-family: var(--serif); }
+        .contact .section-sub { color: rgba(255,255,255,0.6); }
+        .contact form { display: flex; flex-direction: column; gap: 0.9rem; margin-top: 2rem; }
+        .contact input, .contact textarea {
+            padding: 0.95rem 1.1rem; border: 1px solid rgba(255,255,255,0.15); border-radius: var(--radius);
+            font-size: 0.95rem; font-family: var(--sans);
+            background: rgba(255,255,255,0.08); color: white;
+            transition: border-color 0.2s;
+        }
+        .contact input::placeholder, .contact textarea::placeholder { color: rgba(255,255,255,0.4); }
+        .contact input:focus, .contact textarea:focus { border-color: var(--gold); outline: none; background: rgba(255,255,255,0.12); }
+        .contact textarea { height: 110px; resize: vertical; }
+        .contact .submit-btn {
+            background: var(--gold); color: var(--white);
+            border: none; padding: 1rem; border-radius: var(--radius);
+            font-size: 1rem; font-weight: 600; cursor: pointer;
+            transition: opacity 0.2s;
+            letter-spacing: 0.3px;
+        }
+        .contact .submit-btn:hover { opacity: 0.9; }
+
+        /* FOOTER */
+        footer {
+            text-align: center; padding: 2.5rem 2rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-light); font-size: 0.82rem; line-height: 1.8;
+        }
+        footer strong { color: var(--text); }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero { height: 60vh; padding: 2rem; }
+            .hero h1 { font-size: 2rem; }
+            .stats-bar { gap: 1.5rem; padding: 1.2rem; }
+            .stat .number { font-size: 1.4rem; }
+            .gallery-grid { grid-template-columns: 1fr 1fr; }
+            .gallery-grid .hero-img { grid-column: span 2; grid-row: span 1; aspect-ratio: 16/9; }
+            .neighborhood-grid { grid-template-columns: 1fr; }
+            nav { padding: 0.7rem 1rem; }
+            .nav-phone { display: none; }
+            section, .neighborhood-inner, .video-inner { padding: 3rem 1.5rem; }
+        }
+        @media (max-width: 480px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .gallery-grid .hero-img { grid-column: span 1; }
+            .stats-bar { gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="logo">HYDAM <span>REALTY</span></div>
+    <div class="nav-right">
+        <a href="tel:8054987786" class="nav-phone">📞 (805) 498-7786</a>
+        <a href="#contact" class="cta-btn">Schedule a Tour</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="tag">New Construction · Just Completed 2025</div>
+    <h1>315 Toyon Court</h1>
+    <div class="sub">Thousand Oaks, California 91362</div>
+</section>
+
+<!-- OPEN HOUSE BANNER -->
+<div class="open-house-banner">
+    🏡 Open House: Friday, April 3 · 1:00 – 4:00 PM <span>— All are welcome</span>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+    <div class="stat price">
+        <div class="number">$2,049,000</div>
+        <div class="label">List Price</div>
+    </div>
+    <div class="stat">
+        <div class="number">4</div>
+        <div class="label">Bedrooms</div>
+    </div>
+    <div class="stat">
+        <div class="number">4.5</div>
+        <div class="label">Bathrooms</div>
+    </div>
+    <div class="stat">
+        <div class="number">3,718</div>
+        <div class="label">Sq Ft</div>
+    </div>
+    <div class="stat">
+        <div class="number">7,180</div>
+        <div class="label">Lot Sq Ft</div>
+    </div>
+    <div class="stat">
+        <div class="number">2025</div>
+        <div class="label">Year Built</div>
+    </div>
+</div>
+
+<!-- GALLERY -->
+<section>
+    <h2>Gallery</h2>
+    <p class="section-sub">Brand-new Mediterranean luxury — never been lived in</p>
+    <div class="gallery-grid">
+        <img class="hero-img" src="photos/foyer-chandelier.jpg" alt="Grand two-story foyer with chandelier" onclick="openLightbox(0)">
+        <img class="thumb" src="photos/kitchen-island.jpg" alt="Chef's kitchen with quartz island" onclick="openLightbox(1)">
+        <img class="thumb" src="photos/primary-bath.jpg" alt="Luxury primary bathroom" onclick="openLightbox(2)">
+        <img class="thumb" src="photos/kitchen-detail.jpg" alt="Kitchen detail with premium finishes" onclick="openLightbox(3)">
+        <img class="thumb" src="photos/open-concept.jpg" alt="Open-concept living and kitchen" onclick="openLightbox(4)">
+        <img class="thumb" src="photos/fireplace.jpg" alt="Living room with modern fireplace" onclick="openLightbox(5)">
+        <img class="thumb" src="photos/staircase-above.jpg" alt="Two-story foyer from upper landing" onclick="openLightbox(6)">
+        <img class="thumb" src="photos/entry-arched.jpg" alt="Entry with arched windows" onclick="openLightbox(7)">
+        <img class="thumb" src="photos/backyard.jpg" alt="Backyard with mountain views" onclick="openLightbox(8)">
+        <img class="thumb" src="photos/exterior-wide.jpg" alt="Front exterior full view" onclick="openLightbox(9)">
+        <img class="thumb" src="photos/kitchen-staircase.jpg" alt="Kitchen toward staircase" onclick="openLightbox(10)">
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <button class="lightbox-nav prev" onclick="event.stopPropagation(); navLightbox(-1)">‹</button>
+    <img id="lightbox-img" src="" alt="Full-size photo">
+    <button class="lightbox-nav next" onclick="event.stopPropagation(); navLightbox(1)">›</button>
+</div>
+
+<!-- FEATURES -->
+<section>
+    <h2>Property Highlights</h2>
+    <p class="section-sub">Every detail designed with intention</p>
+    <div class="features-grid">
+        <div class="feature">
+            <div class="icon">🍳</div>
+            <div>
+                <h3>Chef's Kitchen</h3>
+                <p>Oversized quartz waterfall island, walnut cabinetry, marble backsplash, premium appliance suite with double wall ovens, and designer pendant lighting.</p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="icon">⛰️</div>
+            <div>
+                <h3>Mountain Views</h3>
+                <p>Panoramic views of the Santa Monica Mountains from the backyard, balcony, and multiple rooms throughout the home.</p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="icon">📐</div>
+            <div>
+                <h3>10-Foot Ceilings</h3>
+                <p>Soaring two-story foyer with iron chandelier, open floor plan, and abundant natural light from oversized arched windows.</p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="icon">🏘️</div>
+            <div>
+                <h3>Private Cul-de-Sac</h3>
+                <p>Exclusive 9-home community on a quiet cul-de-sac. Flat, usable lot with paver patio and room for a pool.</p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="icon">🏫</div>
+            <div>
+                <h3>Top-Rated Schools</h3>
+                <p>Westlake High School rated 10/10. Conejo Valley Unified — one of the best school districts in Southern California.</p>
+            </div>
+        </div>
+        <div class="feature">
+            <div class="icon">☀️</div>
+            <div>
+                <h3>Solar + Energy Efficient</h3>
+                <p>Built 2025. Solar panels, energy-efficient systems, full builder warranty. Everything is brand new — move right in.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NEIGHBORHOOD -->
+<div class="neighborhood">
+    <div class="neighborhood-inner">
+        <h2>The Neighborhood</h2>
+        <p class="section-sub">Thousand Oaks — ranked one of the safest cities in America</p>
+        <div class="neighborhood-grid">
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3296.8!2d-118.8375!3d34.1975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80e82e5de98cdbbd%3A0xf8e3d8e3b7d9f8c0!2s315%20Toyon%20Ct%2C%20Thousand%20Oaks%2C%20CA%2091362!5e0!3m2!1sen!2sus!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div>
+                <ul class="poi-list">
+                    <li><span class="poi-name">🏫 Westlake High School (10/10)</span><span class="poi-dist">2.5 mi</span></li>
+                    <li><span class="poi-name">🛒 The Oaks Mall</span><span class="poi-dist">3.2 mi</span></li>
+                    <li><span class="poi-name">🌳 Santa Monica Mountains</span><span class="poi-dist">1 mi</span></li>
+                    <li><span class="poi-name">🏌️ North Ranch Country Club</span><span class="poi-dist">1.5 mi</span></li>
+                    <li><span class="poi-name">🏥 Los Robles Medical Center</span><span class="poi-dist">4 mi</span></li>
+                    <li><span class="poi-name">🍽️ Westlake Village Dining</span><span class="poi-dist">2 mi</span></li>
+                    <li><span class="poi-name">🏖️ Malibu Beaches</span><span class="poi-dist">20 mi</span></li>
+                    <li><span class="poi-name">✈️ LAX Airport</span><span class="poi-dist">40 mi</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div class="contact" id="contact">
+    <div class="contact-inner">
+        <h2>Interested in This Home?</h2>
+        <p class="section-sub">Schedule a private showing or ask a question. We respond within the hour.</p>
+        <form id="inquiryForm">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number">
+            <textarea name="message" placeholder="I'd like to schedule a private tour... (optional)"></textarea>
+            <button type="submit" class="submit-btn">Request Private Showing</button>
+        </form>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>Listed by <strong>Mohammed Esa</strong> · DRE #02049800 · Hydam Realty Inc.</p>
+    <p>MLS #225005996 · $390/mo HOA · 2-Car Garage · Mediterranean Style</p>
+    <p style="margin-top:1rem;">© 2025 Hydam Realty Inc. All rights reserved.<br>All information deemed reliable but not guaranteed. Buyer to verify all details.</p>
+</footer>
+
+<script>
+    // Smooth scroll
+    document.querySelectorAll('a[href="#contact"]').forEach(a => {
+        a.addEventListener('click', e => {
+            e.preventDefault();
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+
+    // Gallery lightbox
+    const photos = [
+        'photos/foyer-chandelier.jpg',
+        'photos/kitchen-island.jpg',
+        'photos/primary-bath.jpg',
+        'photos/kitchen-detail.jpg',
+        'photos/open-concept.jpg',
+        'photos/fireplace.jpg',
+        'photos/staircase-above.jpg',
+        'photos/entry-arched.jpg',
+        'photos/backyard.jpg',
+        'photos/exterior-wide.jpg',
+        'photos/kitchen-staircase.jpg'
+    ];
+    let currentPhoto = 0;
+
+    function openLightbox(index) {
+        currentPhoto = index;
+        document.getElementById('lightbox-img').src = photos[index];
+        document.getElementById('lightbox').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox(e) {
+        if (e && e.target !== e.currentTarget && e.target.tagName !== 'BUTTON') return;
+        document.getElementById('lightbox').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+    function navLightbox(dir) {
+        currentPhoto = (currentPhoto + dir + photos.length) % photos.length;
+        document.getElementById('lightbox-img').src = photos[currentPhoto];
+    }
+    document.addEventListener('keydown', e => {
+        if (!document.getElementById('lightbox').classList.contains('active')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') navLightbox(-1);
+        if (e.key === 'ArrowRight') navLightbox(1);
+    });
+
+    // Form handler — sends to Netlify Forms
+    document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const form = this;
+        const data = new FormData(form);
+        
+        // Netlify Forms submission
+        fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams(data).toString()
+        }).then(() => {
+            form.innerHTML = '<p style="font-size:1.2rem;padding:2rem 0;">✓ Thank you! We\'ll be in touch shortly.<br><small style="opacity:0.7">Or call us now: <a href="tel:8054987786" style="color:var(--gold)">(805) 498-7786</a></small></p>';
+        }).catch(() => {
+            // Fallback — open mailto
+            const name = data.get('name');
+            const email = data.get('email');
+            const phone = data.get('phone') || 'Not provided';
+            const msg = data.get('message') || '';
+            const subject = `315 Toyon Ct Inquiry from ${name}`;
+            const body = `Name: ${name}%0AEmail: ${email}%0APhone: ${phone}%0A%0A${msg}`;
+            window.location.href = `mailto:regis.xcal.ops@outlook.com?subject=${encodeURIComponent(subject)}&body=${body}`;
+            form.innerHTML = '<p style="font-size:1.2rem;padding:2rem 0;">Opening your email to send the inquiry...</p>';
+        });
+    });
+</script>
+
+</body>
+</html>
