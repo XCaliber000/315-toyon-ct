@@ -447,7 +447,11 @@
     <div class="contact-inner">
         <h2>Interested in This Home?</h2>
         <p class="section-sub">Schedule a private showing or ask a question. We respond within the hour.</p>
-        <form id="inquiryForm">
+        <form id="inquiryForm" action="https://formsubmit.co/regis.xcal.ops@outlook.com" method="POST">
+            <input type="hidden" name="_subject" value="🏡 New Lead: 315 Toyon Ct Showing Request">
+            <input type="hidden" name="_next" value="https://xcaliber000.github.io/315-toyon-ct/thank-you.html">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
             <input type="text" name="name" placeholder="Full Name" required>
             <input type="email" name="email" placeholder="Email Address" required>
             <input type="tel" name="phone" placeholder="Phone Number">
@@ -511,31 +515,8 @@
         if (e.key === 'ArrowRight') navLightbox(1);
     });
 
-    // Form handler — sends to Netlify Forms
-    document.getElementById('inquiryForm').addEventListener('submit', function(e) {
-        e.preventDefault();
-        const form = this;
-        const data = new FormData(form);
-        
-        // Netlify Forms submission
-        fetch('/', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: new URLSearchParams(data).toString()
-        }).then(() => {
-            form.innerHTML = '<p style="font-size:1.2rem;padding:2rem 0;">✓ Thank you! We\'ll be in touch shortly.<br><small style="opacity:0.7">Or call us now: <a href="tel:8054987786" style="color:var(--gold)">(805) 498-7786</a></small></p>';
-        }).catch(() => {
-            // Fallback — open mailto
-            const name = data.get('name');
-            const email = data.get('email');
-            const phone = data.get('phone') || 'Not provided';
-            const msg = data.get('message') || '';
-            const subject = `315 Toyon Ct Inquiry from ${name}`;
-            const body = `Name: ${name}%0AEmail: ${email}%0APhone: ${phone}%0A%0A${msg}`;
-            window.location.href = `mailto:regis.xcal.ops@outlook.com?subject=${encodeURIComponent(subject)}&body=${body}`;
-            form.innerHTML = '<p style="font-size:1.2rem;padding:2rem 0;">Opening your email to send the inquiry...</p>';
-        });
-    });
+    // Form submits directly to formsubmit.co via POST — no JS handler needed
+    // Leads arrive at regis.xcal.ops@outlook.com with table format
 </script>
 
 </body>
